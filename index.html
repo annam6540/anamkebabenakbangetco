@@ -1,1 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annam Kebab - Cita Rasa Timur Tengah</title>
+    <style>
+        :root {
+            --primary-color: #d32f2f;
+            --secondary-color: #ffb300;
+            --dark-color: #212121;
+            --light-color: #ffffff;
+            --bg-color: #fdf5e6;
+        }
 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--secondary-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--secondary-color);
+            padding-left: 10px;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .about-text {
+            text-align: justify;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .menu-item {
+            border: 1px solid #eee;
+            padding: 1rem;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            border-color: var(--secondary-color);
+        }
+
+        .menu-item h3 {
+            color: var(--dark-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .price {
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .btn-wa {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+
+        .btn-wa:hover {
+            background-color: #128c7e;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--dark-color);
+            color: white;
+            margin-top: 3rem;
+        }
+
+        .badge {
+            background: var(--secondary-color);
+            color: var(--dark-color);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ANNAM KEBAB</h1>
+        <p>Cita Rasa Timur Tengah x Selera Lokal</p>
+    </header>
+
+    <div class="container">
+        <!-- Tentang Usaha -->
+        <section id="tentang">
+            <h2>Tentang Kami</h2>
+            <p class="about-text">
+                Annam Kebab menyajikan makanan cepat saji dengan bahan-bahan berkualitas, higienis, dan diolah secara fresh setiap hari. Dengan saus spesial yang lezat dan harga terjangkau, kami hadir untuk semua kalangan di wilayah Tanah Abang dan sekitarnya.
+            </p>
+        </section>
+
+        <!-- Daftar Produk -->
+        <section id="menu">
+            <h2>Daftar Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Kebab Original</h3>
+                    <span class="price">Rp10.000</span>
+                    <p>Isi daging ayam/sapi dengan sayuran segar dan saus spesial.</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Kebab Sosis</h3>
+                    <span class="price">Rp12.000</span>
+                    <p>Kebab dengan isian sosis lezat dan saus pilihan.</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Kebab Keju</h3>
+                    <span class="price">Rp13.000</span>
+                    <p>Kebab dengan tambahan keju yang lumer dan gurih.</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Kebab Jumbo <span class="badge">Best Seller</span></h3>
+                    <span class="price">Rp15.000</span>
+                    <p>Ukuran besar dengan isi lebih banyak dan rasa lebih puas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Info Kontak -->
+        <section id="kontak">
+            <h2>Info Kontak & Lokasi</h2>
+            <div class="contact-info">
+                <p><strong>📍 Alamat:</strong> Tanah Abang, Jakarta Pusat</p>
+                <p><strong>⏰ Jam Operasional:</strong> 10.00 – 22.00 WIB (Setiap Hari)</p>
+                <p><strong>👤 Pemilik:</strong> Annam S.Pd</p>
+                <p><strong>📧 Email:</strong> khairulannam6540@gmail.com</p>
+                
+                <a href="https://wa.me/6285880523780" class="btn-wa" target="_blank">
+                    Pesan via WhatsApp (085880523780)
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Annam Kebab. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
